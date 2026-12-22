@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtaskflow_lib.a CMakeFiles/taskflow_lib.dir/src/events.cpp.o CMakeFiles/taskflow_lib.dir/src/storage.cpp.o CMakeFiles/taskflow_lib.dir/src/manager.cpp.o CMakeFiles/taskflow_lib.dir/src/cli.cpp.o
+/usr/bin/ranlib libtaskflow_lib.a
