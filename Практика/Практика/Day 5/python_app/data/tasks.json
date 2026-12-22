@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Проверить сериализацию",
+    "priority": 3,
+    "is_done": false,
+    "tags": [
+      "практика",
+      "JSON"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Сохранить отчёт",
+    "priority": 2,
+    "is_done": true,
+    "tags": [
+      "учёба"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Проверить кириллицу: ёжик",
+    "priority": 1,
+    "is_done": false,
+    "tags": [
+      "тест"
+    ]
+  }
+]
